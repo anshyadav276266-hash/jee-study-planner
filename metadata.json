@@ -1,0 +1,6 @@
+{
+  "name": "Axis JEE — Class 11 Study Planner",
+  "description": "Minimalist dark JEE Main & Advanced study planner for Class 11 students with chapter completion tracking, lecture backlog, daily timetable, mock test analytics, and local auto-save.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
